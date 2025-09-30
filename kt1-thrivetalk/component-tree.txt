@@ -1,0 +1,102 @@
+╔══════════════════════════════════════════════════════════════════════════════════╗
+║                          ThriveTalk Landing Page                                 ║
+║                            Древо компонентов                                     ║
+║                           © 2024 Igor Silin                                     ║
+╚══════════════════════════════════════════════════════════════════════════════════╝
+
+📱 App (Главный компонент)
+├── 🏠 Header
+│   ├── 🎯 Logo
+│   ├── 🧭 Navigation
+│   │   ├── 🔄 NavItem (О нас) ← переиспользуемый с props
+│   │   ├── 🔄 NavItem (Услуги) ← переиспользуемый с props
+│   │   └── 🔄 NavItem (Аренда) ← переиспользуемый с props
+│   └── 📞 ContactButton
+├── 🦕 HeroSection
+│   ├── 📝 HeroContent
+│   │   ├── 📰 Title
+│   │   ├── 📄 Description
+│   │   └── ⭐ BadgeRating
+│   └── 🖼️ HeroImage (динозавр на велосипеде)
+├── ℹ️ AboutSection
+│   ├── 📰 SectionTitle
+│   ├── 📝 AboutContent
+│   │   └── 📄 Description
+│   └── 🖼️ AboutImage (фото мастерской)
+├── 🔧 ServicesSection
+│   ├── 📰 SectionTitle
+│   └── 📊 ServiceGrid
+│       ├── 🔄 ServiceCard (Годовое ТО) ← переиспользуемый с props
+│       ├── 🔄 ServiceCard (Выравнивание колес) ← переиспользуемый с props
+│       └── 🔄 ServiceCard (Настройка переключателей) ← переиспользуемый с props
+└── 🚴 RentalSection
+    ├── 🖼️ RentalImage (велосипеды)
+    └── 📝 RentalContent
+        ├── 📰 SectionTitle
+        └── 📄 Description
+
+╔══════════════════════════════════════════════════════════════════════════════════╗
+║                           ПЕРЕИСПОЛЬЗУЕМЫЕ КОМПОНЕНТЫ                           ║
+╚══════════════════════════════════════════════════════════════════════════════════╝
+
+🔄 ServiceCard
+   Props:
+   • title: string (заголовок услуги)
+   • color: string (цвет фона карточки)
+   • icon?: string (иконка услуги, опционально)
+   
+   Использование:
+   • Годовое ТО (темно-синий фон)
+   • Выравнивание колес (синий фон)
+   • Настройка переключателей (зеленый фон)
+
+🔄 NavItem
+   Props:
+   • text: string (текст пункта меню)
+   • href: string (ссылка)
+   • active?: boolean (активный пункт)
+
+╔══════════════════════════════════════════════════════════════════════════════════╗
+║                              СТРУКТУРА ФАЙЛОВ                                   ║
+╚══════════════════════════════════════════════════════════════════════════════════╝
+
+src/
+├── components/
+│   ├── Header/
+│   │   ├── Header.js
+│   │   ├── Header.module.css
+│   │   ├── Logo/
+│   │   ├── Navigation/
+│   │   │   ├── Navigation.js
+│   │   │   ├── Navigation.module.css
+│   │   │   └── NavItem/
+│   │   │       ├── NavItem.js (переиспользуемый)
+│   │   │       └── NavItem.module.css
+│   │   └── ContactButton/
+│   ├── HeroSection/
+│   ├── AboutSection/
+│   ├── ServicesSection/
+│   │   ├── ServicesSection.js
+│   │   ├── ServicesSection.module.css
+│   │   └── ServiceCard/
+│   │       ├── ServiceCard.js (переиспользуемый)
+│   │       └── ServiceCard.module.css
+│   ├── RentalSection/
+│   └── common/
+│       ├── SectionTitle/
+│       └── BadgeRating/
+├── layouts/
+│   └── core/
+│       └── base.css
+├── assets/
+│   └── images/
+├── App.js
+└── App.css (глобальные стили)
+
+╔══════════════════════════════════════════════════════════════════════════════════╗
+║ АРХИТЕКТУРНЫЕ ПРИНЦИПЫ:                                                         ║
+║ • CSS модули для каждого компонента                                             ║
+║ • Grid/Flex для сеток                                                           ║
+║ • Переиспользуемые компоненты с props                                           ║
+║ • Модульная структура                                                           ║
+╚══════════════════════════════════════════════════════════════════════════════════╝

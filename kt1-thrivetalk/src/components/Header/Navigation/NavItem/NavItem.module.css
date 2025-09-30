@@ -1,0 +1,42 @@
+/**
+ * NavItem стили - переиспользуемый компонент навигации Велозар
+ * © 2024 Igor Silin
+ */
+
+.navItem {
+  color: #666;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 16px;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navItem:hover {
+  color: #333;
+}
+
+.navItem.active {
+  color: #333;
+  font-weight: 500;
+}
+
+.navItem.active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ff8c00;
+  border-radius: 1px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .navItem {
+    font-size: 14px;
+    padding: 8px 15px;
+  }
+}

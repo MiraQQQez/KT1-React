@@ -1,0 +1,100 @@
+/**
+ * BikeRentalSection стили - секция проката велосипедов
+ * © 2024 Igor Silin
+ */
+
+.bikeRentalSection {
+  background-color: #f5f5dc;
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.imageContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bikesImage {
+  width: 100%;
+  height: auto;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.textContainer {
+  flex: 1;
+  padding-left: 40px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 300;
+  color: #4a4a7a;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #4a4a7a;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .bikeRentalSection {
+    padding: 60px 0;
+  }
+  
+  .container {
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .textContainer {
+    padding-left: 0;
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .description {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bikeRentalSection {
+    padding: 40px 0;
+  }
+  
+  .container {
+    padding: 0 15px;
+    gap: 30px;
+  }
+  
+  .title {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .description {
+    font-size: 15px;
+  }
+}

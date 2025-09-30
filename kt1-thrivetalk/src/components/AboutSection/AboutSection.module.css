@@ -1,0 +1,163 @@
+/**
+ * AboutSection стили - секция "О нас" с flexbox layout
+ * © 2024 Igor Silin
+ */
+
+.aboutSection {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.aboutContent {
+  flex: 1;
+  max-width: 500px;
+}
+
+.sectionTitle {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.sectionTitle::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #3498db, #27ae60);
+  border-radius: 2px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.statItem {
+  text-align: center;
+}
+
+.statNumber {
+  display: block;
+  font-size: 32px;
+  font-weight: 700;
+  color: #3498db;
+  margin-bottom: 5px;
+}
+
+.statLabel {
+  font-size: 14px;
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.aboutImage {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imagePlaceholder {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border-radius: 20px;
+  padding: 60px;
+  text-align: center;
+  font-size: 80px;
+  line-height: 1;
+  border: 2px solid #dee2e6;
+  color: #6c757d;
+}
+
+.imagePlaceholder p {
+  font-size: 16px;
+  margin: 20px 0 0 0;
+  color: #6c757d;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .container {
+    gap: 40px;
+  }
+  
+  .stats {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutSection {
+    padding: 80px 0;
+  }
+  
+  .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .sectionTitle {
+    font-size: 28px;
+  }
+  
+  .sectionTitle::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .stats {
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .statNumber {
+    font-size: 28px;
+  }
+  
+  .imagePlaceholder {
+    padding: 40px;
+    font-size: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutSection {
+    padding: 60px 0;
+  }
+  
+  .sectionTitle {
+    font-size: 24px;
+  }
+  
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .imagePlaceholder {
+    padding: 30px;
+    font-size: 50px;
+  }
+}

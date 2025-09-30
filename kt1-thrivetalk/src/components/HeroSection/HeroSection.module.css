@@ -1,0 +1,119 @@
+/**
+ * HeroSection стили - главная секция Веломастерской "Велозар"
+ * © 2024 Igor Silin
+ */
+
+.heroSection {
+  background-color: #f5f5dc;
+  padding: 80px 0;
+  color: #333;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.heroContent {
+  flex: 1;
+  max-width: 600px;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 30px;
+  color: #4a4a7a;
+}
+
+.highlight {
+  color: #4a4a7a;
+  font-style: italic;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  margin-bottom: 0;
+  max-width: 500px;
+}
+
+.heroImage {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.dinosaurImage {
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .container {
+    gap: 40px;
+  }
+  
+  .title {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding: 80px 0;
+  }
+  
+  .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+  
+  .description {
+    font-size: 16px;
+  }
+  
+  .imagePlaceholder {
+    padding: 40px;
+    font-size: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroSection {
+    padding: 60px 0;
+  }
+  
+  .title {
+    font-size: 28px;
+  }
+  
+  .ctaButton {
+    padding: 14px 28px;
+    font-size: 14px;
+  }
+  
+  .imagePlaceholder {
+    padding: 30px;
+    font-size: 50px;
+  }
+}

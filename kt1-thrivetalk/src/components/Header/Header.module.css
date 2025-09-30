@@ -1,0 +1,93 @@
+/**
+ * Header стили - шапка сайта Велозар с flexbox layout
+ * © 2024 Igor Silin
+ */
+
+.header {
+  background-color: #f5f5dc;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+.logo {
+  flex-shrink: 0;
+}
+
+.logoImage {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex: 1;
+  justify-content: center;
+}
+
+.contactButton {
+  background: linear-gradient(135deg, #ff8c00, #ff6b00);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.contactButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 140, 0, 0.4);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .container {
+    height: 70px;
+    padding: 0 15px;
+  }
+  
+  .logoText {
+    font-size: 24px;
+  }
+  
+  .navigation {
+    gap: 5px;
+  }
+  
+  .contactButton {
+    padding: 10px 20px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    height: 60px;
+  }
+  
+  .logoText {
+    font-size: 20px;
+  }
+  
+  .contactButton {
+    padding: 8px 16px;
+    font-size: 11px;
+  }
+}

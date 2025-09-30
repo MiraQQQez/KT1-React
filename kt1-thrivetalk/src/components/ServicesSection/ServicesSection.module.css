@@ -1,0 +1,29 @@
+/**
+ * ServicesSection стили - секция с тремя карточками услуг
+ * © 2024 Igor Silin
+ */
+
+.servicesSection {
+  padding: 0;
+  margin: 0;
+}
+
+.servicesGrid {
+  display: flex;
+  width: 100%;
+  min-height: 300px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .servicesGrid {
+    flex-direction: column;
+    min-height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .servicesGrid {
+    flex-direction: column;
+  }
+}
